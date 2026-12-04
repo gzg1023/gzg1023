@@ -34,6 +34,9 @@ An iOS app for film photography. Organize your rolls and scans, manage film and 
 **[JourneyStamp ↗](https://journeystamp.app)**  
 A travel memory app that brings your photos, places, and journeys together in a personal archive.
 
+**[Omphalos ↗](https://github.com/gzg1023/omphalos)** · [Live Demo](https://gzg1023.github.io/omphalos/)  
+An open-source, self-hosted AI capability hub for enterprises. Its first module, SkillHub, provides centralized skill management, version approval, access control, and MCP distribution for Claude Code, Codex, and other AI agents.
+
 ### Applied AI
 
 Exploring practical AI adoption for small businesses and cross-border e-commerce teams.
