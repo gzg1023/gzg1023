@@ -31,11 +31,11 @@ Built consumer-facing web and H5 applications, focusing on mobile user experienc
 **[Roll36 ↗](https://roll36.app)**  
 An iOS app for film photography. Organize your rolls and scans, manage film and camera inventories, and share your photographs.
 
-**[JourneyStamp ↗](https://journeystamp.app)**  
-A travel memory app that brings your photos, places, and journeys together in a personal archive.
-
 **[Omphalos ↗](https://github.com/gzg1023/omphalos)** · [Live Demo](https://gzg1023.github.io/omphalos/)  
 An open-source, self-hosted AI capability hub for enterprises. Its first module, SkillHub, provides centralized skill management, version approval, access control, and MCP distribution for Claude Code, Codex, and other AI agents.
+
+**[JourneyStamp ↗](https://journeystamp.app)**  
+A travel memory app that brings your photos, places, and journeys together in a personal archive.
 
 ### Applied AI
 
